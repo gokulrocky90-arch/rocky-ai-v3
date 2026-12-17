@@ -1,10 +1,11 @@
 {
-  "name": "ROCKY AI",
-  "short_name": "ROCKY AI",
+  "id": "./",
+  "name": "ROCKY AI V3",
+  "short_name": "ROCKY V3",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
-"orientation": "portrait",
+  "orientation": "portrait",
   "background_color": "#030912",
   "theme_color": "#030912",
   "icons": [
